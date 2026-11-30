@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="264" viewBox="0 0 440 264" role="img">
+<title>Ether — Headless process supervisor &amp; graph telemetry substrate</title>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#B8BBC4;white-space:pre}
+.sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.ink{fill:#F1F1F3}
+.muted{fill:#8B8F9A}
+.amber{fill:#E6A947}
+.cool{fill:#6AA9FF}
+.ok{fill:#5EC48E}
+.w{font-weight:600}
+</style>
+
+<rect x="0" y="0" width="440" height="264" rx="8" fill="#17181C"/>
+<rect x="0" y="0" width="440" height="34" rx="8" fill="#1D1F24"/>
+<rect x="0" y="26" width="440" height="8" fill="#1D1F24"/>
+<line x1="0" y1="34.5" x2="440" y2="34.5" stroke="#2A2D35"/>
+
+<rect x="12" y="9" width="18" height="16" rx="3" fill="#212B3B"/>
+<text x="21" y="21" font-size="11" class="cool w" text-anchor="middle">1</text>
+<text x="38" y="21" font-size="12.5" class="ink w">ether</text>
+<text x="426" y="21" font-size="11.5" class="ok" text-anchor="end">Active · PyPI 0.1.4</text>
+
+<!-- Recessed Console Specimen -->
+<rect x="14" y="48" width="412" height="156" rx="6" fill="#121316" stroke="#2A2D35"/>
+<text x="28" y="72" font-size="11.5" class="amber">$</text>
+<text x="42" y="72" font-size="11.5" class="ink">pip install ether-core &amp;&amp; ether doctor</text>
+
+<line x1="28" y1="86" x2="412" y2="86" stroke="#22252C"/>
+
+<text x="28" y="108" font-size="11" class="cool">executor</text>
+<text x="116" y="108" font-size="11" class="ink">pure-argv · env secrets stripped</text>
+
+<text x="28" y="130" font-size="11" class="cool">spooler</text>
+<text x="116" y="130" font-size="11" class="ok">206,169 lines/s · 0.366 MB RSS</text>
+
+<text x="28" y="152" font-size="11" class="amber">gateway</text>
+<text x="116" y="152" font-size="11" class="ink">GatePolicy.SAFE · 14/14 SSRF blocked</text>
+
+<text x="28" y="174" font-size="11" class="cool">graph</text>
+<text x="116" y="174" font-size="11" class="ink">SQLite WAL + Ed25519 audit seal</text>
+
+<text x="28" y="194" font-size="10.5" class="muted">648 hostile fuzz streams · 0.00% crash rate</text>
+
+<!-- Bottom Bar -->
+<line x1="0" y1="218.5" x2="440" y2="218.5" stroke="#2A2D35"/>
+<text x="16" y="246" font-size="13" class="sans ink">Headless supervisor &amp; telemetry substrate</text>
+<text x="424" y="246" font-size="11" class="muted" text-anchor="end">python · mcp</text>
+
+<rect x="0.5" y="0.5" width="439" height="263" rx="8" fill="none" stroke="#2A2D35"/>
+</svg>
